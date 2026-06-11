@@ -121,7 +121,7 @@ MyTimetable.xcodeproj 또는 MyTimetable.xcworkspace 열기
 
 ## 8. 시연 영상
 
-YouTube 시연 영상 링크: 링크 입력 예정
+YouTube 시연 영상 링크: (https://youtube.com/shorts/ICAOm25-cd0?si=9oSfayY8FKZQdfpn)
 
 ## 9. 시연 흐름
 
